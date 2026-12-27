@@ -67,4 +67,4 @@ The flag is `academy{honey.roasted.peanuts}`. The platform accepted it.
 
 The decryption works for the same reason as in WebNet0: the session uses RSA key exchange, so the server's private key is enough to recover the session keys from a recorded handshake.
 
-Once the traffic is decrypted, Wireshark can rebuild every file the server sent, including the image. A JPEG file can hold text as well as picture data, and image viewers ignore that text, so the picture looks normal. A text search on the raw file finds it straight away. The same search can be done with `strings vulture.jpg | grep -i pico` in Git Bash, or with a hex editor.
+Once the traffic is decrypted, Wireshark can rebuild every file the server sent, including the image. A JPEG file can hold text as well as picture data, and image viewers ignore that text, so the picture looks normal. A text search on the raw file finds it straight away. The same search can be done with `strings vulture.jpg | grep -i academy` in Git Bash, or with a hex editor.
