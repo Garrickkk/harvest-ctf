@@ -8,7 +8,7 @@
 | Platform | CyLab Security Academy (formerly picoCTF) |
 | Category | Forensics |
 | Files provided | A packet capture (`capture.pcapng`) and the script that sent the flag (`send.py`) |
-| Flag format | `academy{...}` |
+| Flag format | `picoCTF{...}` |
 
 ![The scrambled-bytes challenge](images/challenge.png)
 
@@ -135,7 +135,7 @@ The seed is `1614044650`, the same second as the first packet. All 1,992 source 
 
 ## Result
 
-The flag is `FLAG_GOES_HERE`. The platform accepted it.
+The flag is `picoCTF{n0_t1m3_t0_w4st3_5hufflin9_ar0und}`. The platform accepted it.
 
 ## Why it works
 
